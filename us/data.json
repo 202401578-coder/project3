@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:39:40+09:00",
+  "generated_at": "2026-12-01T11:11:43+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -22,6 +22,33 @@
   ],
   "errors": [],
   "items": [
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "What this year’s Black Friday trends say about how people shop",
+      "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+      "published_iso": "2026-11-30T19:00:00+00:00",
+      "published_kst": "2026.12.01 04:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "published_iso": "2026-11-30T17:00:00+00:00",
+      "published_kst": "2026.12.01 02:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "published_iso": "2026-11-30T15:00:00+00:00",
+      "published_kst": "2026.12.01 00:00"
+    },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
@@ -68,31 +95,22 @@
       "published_kst": "2026.11.24 23:00"
     },
     {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "We’re expanding our London home in King's Cross.",
-      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/expanding-london-home-kings-cross/",
-      "published_iso": "2026-11-24T08:00:00+00:00",
-      "published_kst": "2026.11.24 17:00"
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "source": "NVIDIA Newsroom 보도자료",
+      "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "published_iso": "2026-11-30T17:00:00+00:00",
+      "published_kst": "2026.12.01 02:00"
     },
     {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "See what 6 builders are making with Gemini 4 Hydrogen",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
-      "published_iso": "2026-11-23T18:00:00+00:00",
-      "published_kst": "2026.11.24 03:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Here are 4 things you didn’t know you could do with Gemini Canvas.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/",
-      "published_iso": "2026-11-23T18:00:00+00:00",
-      "published_kst": "2026.11.24 03:00"
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "source": "NVIDIA Newsroom 보도자료",
+      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "published_iso": "2026-11-30T14:00:00+00:00",
+      "published_kst": "2026.11.30 23:00"
     },
     {
       "ticker": "NVDA",
@@ -145,24 +163,6 @@
       "source": "NVIDIA Newsroom 보도자료",
       "title": "NVIDIA Introduces Nemotron for Science to Accelerate Discoveries With Agents",
       "url": "https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents",
-      "published_iso": "2026-11-16T16:00:00+00:00",
-      "published_kst": "2026.11.17 01:00"
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "source": "NVIDIA Newsroom 보도자료",
-      "title": "NVIDIA Expands Vera CPU Platform to Accelerate Scientific Discovery",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-expands-vera-cpu-platform-to-accelerate-scientific-discovery",
-      "published_iso": "2026-11-16T16:00:00+00:00",
-      "published_kst": "2026.11.17 01:00"
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "source": "NVIDIA Newsroom 보도자료",
-      "title": "NVIDIA Announces Collaboration With IBM and Fermi National Accelerator Laboratory to Launch Quantum-Classical Codesign Platform, Plus Error-Correction Breakthrough to Advance Practical Quantum Computing",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-collaboration-with-ibm-and-fermi-national-accelerator-laboratory-to-launch-quantum-classical-codesign-platform-plus-error-correction-breakthrough-to-advance-practical-quantum-computing",
       "published_iso": "2026-11-16T16:00:00+00:00",
       "published_kst": "2026.11.17 01:00"
     }
