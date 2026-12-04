@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:13:23+09:00",
+  "generated_at": "2026-12-04T18:43:14+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -26,6 +26,15 @@
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
+      "title": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+      "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+      "published_iso": "2026-12-03T18:30:00+00:00",
+      "published_kst": "2026.12.04 03:30"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
       "title": "Try Pillowfort, an experimental game creation tool built with game creators",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
       "published_iso": "2026-12-03T18:00:00+00:00",
@@ -36,9 +45,18 @@
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
       "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "published_iso": "2026-12-03T18:00:00+00:00",
       "published_kst": "2026.12.04 03:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "published_iso": "2026-12-03T17:00:00+00:00",
+      "published_kst": "2026.12.04 02:00"
     },
     {
       "ticker": "GOOGL",
@@ -53,46 +71,28 @@
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "published_iso": "2026-12-02T17:00:00+00:00",
-      "published_kst": "2026.12.03 02:00"
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "published_iso": "2026-12-03T14:00:00+00:00",
+      "published_kst": "2026.12.03 23:00"
     },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "See what 14 builders are making with Gemini 4 models",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
-      "published_iso": "2026-12-02T17:00:00+00:00",
-      "published_kst": "2026.12.03 02:00"
+      "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+      "published_iso": "2026-12-03T12:54:00+00:00",
+      "published_kst": "2026.12.03 21:54"
     },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
-      "published_iso": "2026-12-02T16:00:00+00:00",
-      "published_kst": "2026.12.03 01:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "6 tips to stay safe online and spot modern advertising scams",
-      "url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
-      "published_iso": "2026-12-02T16:00:00+00:00",
-      "published_kst": "2026.12.03 01:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Create polished videos out of your everyday clips in Google Photos.",
-      "url": "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/",
-      "published_iso": "2026-12-01T19:00:00+00:00",
-      "published_kst": "2026.12.02 04:00"
+      "title": "Stay ahead of culture with YouTube Insights.",
+      "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+      "published_iso": "2026-12-03T09:26:00+00:00",
+      "published_kst": "2026.12.03 18:26"
     },
     {
       "ticker": "NVDA",
