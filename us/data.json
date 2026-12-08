@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:36:53+09:00",
+  "generated_at": "2026-12-08T11:03:32+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -22,6 +22,42 @@
   ],
   "errors": [],
   "items": [
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published_iso": "2026-12-07T18:00:00+00:00",
+      "published_kst": "2026.12.08 03:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.",
+      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/",
+      "published_iso": "2026-12-07T18:00:00+00:00",
+      "published_kst": "2026.12.08 03:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+      "published_iso": "2026-12-07T18:00:00+00:00",
+      "published_kst": "2026.12.08 03:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Relive your favorite 2026 moments with Google Photos Recap",
+      "url": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+      "published_iso": "2026-12-07T14:00:00+00:00",
+      "published_kst": "2026.12.07 23:00"
+    },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
@@ -57,42 +93,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "published_iso": "2026-12-03T17:00:00+00:00",
       "published_kst": "2026.12.04 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
-      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
-      "published_iso": "2026-12-03T17:00:00+00:00",
-      "published_kst": "2026.12.04 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "published_iso": "2026-12-03T14:00:00+00:00",
-      "published_kst": "2026.12.03 23:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
-      "published_iso": "2026-12-03T12:54:00+00:00",
-      "published_kst": "2026.12.03 21:54"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Stay ahead of culture with YouTube Insights.",
-      "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
-      "published_iso": "2026-12-03T09:26:00+00:00",
-      "published_kst": "2026.12.03 18:26"
     },
     {
       "ticker": "NVDA",
