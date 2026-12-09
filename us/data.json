@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:10:00+09:00",
+  "generated_at": "2026-12-09T20:29:01+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -26,10 +26,28 @@
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "Bringing Nano Banana 3 to Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
-      "published_iso": "2026-12-08T17:00:00+00:00",
-      "published_kst": "2026.12.09 02:00"
+      "title": "How people searched in new ways in 2026",
+      "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+      "published_iso": "2026-12-09T08:01:00+00:00",
+      "published_kst": "2026.12.09 17:01"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Year in Search 2026: Explore this year’s top trending searches.",
+      "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
+      "published_iso": "2026-12-09T08:01:00+00:00",
+      "published_kst": "2026.12.09 17:01"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/",
+      "published_iso": "2026-12-09T08:00:00+00:00",
+      "published_kst": "2026.12.09 17:00"
     },
     {
       "ticker": "GOOGL",
@@ -73,24 +91,6 @@
       "source": "Google 공식 블로그",
       "title": "Nano Banana 3 brings precise creative control to your images",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "published_iso": "2026-12-08T17:00:00+00:00",
-      "published_kst": "2026.12.09 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Scaling AI solutions in accessibility, food security, health, and wildfires",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/",
-      "published_iso": "2026-12-08T17:00:00+00:00",
-      "published_kst": "2026.12.09 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "published_iso": "2026-12-08T17:00:00+00:00",
       "published_kst": "2026.12.09 02:00"
     },
