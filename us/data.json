@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:43:59+09:00",
+  "generated_at": "2026-12-12T12:24:36+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -22,6 +22,24 @@
   ],
   "errors": [],
   "items": [
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "14 of the top Nano Banana trends of 2026",
+      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+      "published_iso": "2026-12-11T17:00:00+00:00",
+      "published_kst": "2026.12.12 02:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "10 years of showing our work in health and AI",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+      "published_iso": "2026-12-11T17:00:00+00:00",
+      "published_kst": "2026.12.12 02:00"
+    },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
@@ -53,6 +71,15 @@
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
+      "title": "Hand off more to-dos with new connected apps in Gemini.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+      "published_iso": "2026-12-10T17:00:00+00:00",
+      "published_kst": "2026.12.11 02:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
       "title": "Accurate, robust transcription for real-world audio",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "published_iso": "2026-12-10T17:00:00+00:00",
@@ -62,35 +89,8 @@
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "published_iso": "2026-12-10T17:00:00+00:00",
-      "published_kst": "2026.12.11 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "UCP checkout expands across Google and more platforms",
-      "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
-      "published_iso": "2026-12-10T17:00:00+00:00",
-      "published_kst": "2026.12.11 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "published_iso": "2026-12-10T17:00:00+00:00",
-      "published_kst": "2026.12.11 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "The American Medical Association brings our AI training to healthcare professionals.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "published_iso": "2026-12-10T17:00:00+00:00",
       "published_kst": "2026.12.11 02:00"
     },
