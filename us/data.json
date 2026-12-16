@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:34:40+09:00",
+  "generated_at": "2026-12-17T02:58:33+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -26,6 +26,51 @@
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
+      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+      "published_iso": "2026-12-16T20:00:00+00:00",
+      "published_kst": "2026.12.17 05:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Generate more AI videos in Google Vids through January 31",
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "published_iso": "2026-12-16T17:00:00+00:00",
+      "published_kst": "2026.12.17 02:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "published_iso": "2026-12-16T17:00:00+00:00",
+      "published_kst": "2026.12.17 02:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Providing schools and parents controls for AI products",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "published_iso": "2026-12-16T16:16:00+00:00",
+      "published_kst": "2026.12.17 01:16"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published_iso": "2026-12-16T16:00:00+00:00",
+      "published_kst": "2026.12.17 01:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
       "title": "Gemini Decision 2: A frontier decision model",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "published_iso": "2026-12-15T21:00:00+00:00",
@@ -48,51 +93,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
       "published_iso": "2026-12-15T18:00:00+00:00",
       "published_kst": "2026.12.16 03:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Introducing Lyria 4 in Google Flow Music",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
-      "published_iso": "2026-12-15T18:00:00+00:00",
-      "published_kst": "2026.12.16 03:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Announcing the first research projects selected for REPLIQA",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
-      "published_iso": "2026-12-15T18:00:00+00:00",
-      "published_kst": "2026.12.16 03:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "published_iso": "2026-12-15T17:30:00+00:00",
-      "published_kst": "2026.12.16 02:30"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Helping AI understand people in their own languages and cultures",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
-      "published_iso": "2026-12-15T17:00:00+00:00",
-      "published_kst": "2026.12.16 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "published_iso": "2026-12-15T15:00:00+00:00",
-      "published_kst": "2026.12.16 00:00"
     },
     {
       "ticker": "NVDA",
