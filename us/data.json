@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:41:13+09:00",
+  "generated_at": "2026-12-16T15:34:40+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -26,73 +26,73 @@
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "published_iso": "2026-12-14T17:00:00+00:00",
-      "published_kst": "2026.12.15 02:00"
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "published_iso": "2026-12-15T21:00:00+00:00",
+      "published_kst": "2026.12.16 06:00"
     },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "The biggest upgrade to Gemini Live yet",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-      "published_iso": "2026-12-14T17:00:00+00:00",
-      "published_kst": "2026.12.15 02:00"
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "published_iso": "2026-12-15T18:00:00+00:00",
+      "published_kst": "2026.12.16 03:00"
     },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "How the UK searched for love IRL in 2026",
-      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/",
-      "published_iso": "2026-12-14T17:00:00+00:00",
-      "published_kst": "2026.12.15 02:00"
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "published_iso": "2026-12-15T18:00:00+00:00",
+      "published_kst": "2026.12.16 03:00"
     },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "14 of the top Nano Banana trends of 2026",
-      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
-      "published_iso": "2026-12-11T17:00:00+00:00",
-      "published_kst": "2026.12.12 02:00"
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "published_iso": "2026-12-15T18:00:00+00:00",
+      "published_kst": "2026.12.16 03:00"
     },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "10 years of showing our work in health and AI",
-      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
-      "published_iso": "2026-12-11T17:00:00+00:00",
-      "published_kst": "2026.12.12 02:00"
+      "title": "Announcing the first research projects selected for REPLIQA",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+      "published_iso": "2026-12-15T18:00:00+00:00",
+      "published_kst": "2026.12.16 03:00"
     },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
-      "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
-      "published_iso": "2026-12-11T03:00:00+00:00",
-      "published_kst": "2026.12.11 12:00"
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "published_iso": "2026-12-15T17:30:00+00:00",
+      "published_kst": "2026.12.16 02:30"
     },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
-      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
-      "published_iso": "2026-12-10T23:00:00+00:00",
-      "published_kst": "2026.12.11 08:00"
+      "title": "Helping AI understand people in their own languages and cultures",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
+      "published_iso": "2026-12-15T17:00:00+00:00",
+      "published_kst": "2026.12.16 02:00"
     },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "Get more done in Chrome with 3 updates to skills",
-      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-      "published_iso": "2026-12-10T18:00:00+00:00",
-      "published_kst": "2026.12.11 03:00"
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "published_iso": "2026-12-15T15:00:00+00:00",
+      "published_kst": "2026.12.16 00:00"
     },
     {
       "ticker": "NVDA",
