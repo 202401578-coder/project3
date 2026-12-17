@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:10:18+09:00",
+  "generated_at": "2026-12-18T03:27:34+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -26,73 +26,73 @@
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
+      "title": "Google.org supports pediatric literacy in Georgia.",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+      "published_iso": "2026-12-17T17:00:00+00:00",
+      "published_kst": "2026.12.18 02:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Inside our project to curb stop-and-go traffic",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+      "published_iso": "2026-12-17T17:00:00+00:00",
+      "published_kst": "2026.12.18 02:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Google Play introduced more ways to reach, build, and grow in 2026.",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
+      "published_iso": "2026-12-17T17:00:00+00:00",
+      "published_kst": "2026.12.18 02:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "published_iso": "2026-12-17T17:00:00+00:00",
+      "published_kst": "2026.12.18 02:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published_iso": "2026-12-17T17:00:00+00:00",
+      "published_kst": "2026.12.18 02:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "published_iso": "2026-12-17T17:00:00+00:00",
+      "published_kst": "2026.12.18 02:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "published_iso": "2026-12-17T14:00:00+00:00",
+      "published_kst": "2026.12.17 23:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "published_iso": "2026-12-16T20:00:00+00:00",
       "published_kst": "2026.12.17 05:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
-      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
-      "published_iso": "2026-12-16T20:00:00+00:00",
-      "published_kst": "2026.12.17 05:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
-      "published_iso": "2026-12-16T18:00:00+00:00",
-      "published_kst": "2026.12.17 03:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Generate more AI videos in Google Vids through January 31",
-      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
-      "published_iso": "2026-12-16T17:00:00+00:00",
-      "published_kst": "2026.12.17 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
-      "published_iso": "2026-12-16T17:00:00+00:00",
-      "published_kst": "2026.12.17 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Providing schools and parents controls for AI products",
-      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
-      "published_iso": "2026-12-16T16:16:00+00:00",
-      "published_kst": "2026.12.17 01:16"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "published_iso": "2026-12-16T16:00:00+00:00",
-      "published_kst": "2026.12.17 01:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
-      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
-      "published_iso": "2026-12-16T14:00:00+00:00",
-      "published_kst": "2026.12.16 23:00"
     },
     {
       "ticker": "NVDA",
