@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:16:02+09:00",
+  "generated_at": "2026-12-19T05:36:56+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -22,6 +22,24 @@
   ],
   "errors": [],
   "items": [
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published_iso": "2026-12-18T16:00:00+00:00",
+      "published_kst": "2026.12.19 01:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "published_iso": "2026-12-18T16:00:00+00:00",
+      "published_kst": "2026.12.19 01:00"
+    },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
@@ -71,28 +89,10 @@
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
       "source": "Google 공식 블로그",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "published_iso": "2026-12-17T17:00:00+00:00",
-      "published_kst": "2026.12.18 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "published_iso": "2026-12-17T17:00:00+00:00",
       "published_kst": "2026.12.18 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "published_iso": "2026-12-17T14:00:00+00:00",
-      "published_kst": "2026.12.17 23:00"
     },
     {
       "ticker": "NVDA",
