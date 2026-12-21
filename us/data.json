@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:58:14+09:00",
+  "generated_at": "2026-12-22T04:00:53+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -22,6 +22,15 @@
   ],
   "errors": [],
   "items": [
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Spot market shifts faster with Google Trends in Ask Advisor.",
+      "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+      "published_iso": "2026-12-21T17:00:00+00:00",
+      "published_kst": "2026.12.22 02:00"
+    },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
@@ -82,15 +91,6 @@
       "source": "Google 공식 블로그",
       "title": "A new fund to help scientists validate AI-generated ideas",
       "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-      "published_iso": "2026-12-17T17:00:00+00:00",
-      "published_kst": "2026.12.18 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "published_iso": "2026-12-17T17:00:00+00:00",
       "published_kst": "2026.12.18 02:00"
     },
