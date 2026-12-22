@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:57:38+09:00",
+  "generated_at": "2026-12-23T01:49:29+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -22,6 +22,24 @@
   ],
   "errors": [],
   "items": [
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+      "published_iso": "2026-12-22T16:00:00+00:00",
+      "published_kst": "2026.12.23 01:00"
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "published_iso": "2026-12-22T14:30:00+00:00",
+      "published_kst": "2026.12.22 23:30"
+    },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
@@ -73,24 +91,6 @@
       "source": "Google 공식 블로그",
       "title": "Google.org supports pediatric literacy in Georgia.",
       "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
-      "published_iso": "2026-12-17T17:00:00+00:00",
-      "published_kst": "2026.12.18 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Inside our project to curb stop-and-go traffic",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
-      "published_iso": "2026-12-17T17:00:00+00:00",
-      "published_kst": "2026.12.18 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Google Play introduced more ways to reach, build, and grow in 2026.",
-      "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
       "published_iso": "2026-12-17T17:00:00+00:00",
       "published_kst": "2026.12.18 02:00"
     },
