@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:49:29+09:00",
+  "generated_at": "2026-12-23T06:59:43+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -22,6 +22,15 @@
   ],
   "errors": [],
   "items": [
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "How we got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "published_iso": "2026-12-22T19:20:00+00:00",
+      "published_kst": "2026.12.23 04:20"
+    },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
@@ -82,15 +91,6 @@
       "source": "Google 공식 블로그",
       "title": "Here’s how we help cities time traffic lights to cut emissions.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
-      "published_iso": "2026-12-17T17:00:00+00:00",
-      "published_kst": "2026.12.18 02:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Google.org supports pediatric literacy in Georgia.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
       "published_iso": "2026-12-17T17:00:00+00:00",
       "published_kst": "2026.12.18 02:00"
     },
