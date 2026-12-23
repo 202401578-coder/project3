@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:24:42+09:00",
+  "generated_at": "2026-12-23T19:08:05+09:00",
   "sources": [
     {
       "ticker": "GOOGL",
@@ -22,6 +22,15 @@
   ],
   "errors": [],
   "items": [
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet / Google",
+      "source": "Google 공식 블로그",
+      "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+      "published_iso": "2026-12-23T02:00:00+00:00",
+      "published_kst": "2026.12.23 11:00"
+    },
     {
       "ticker": "GOOGL",
       "company": "Alphabet / Google",
@@ -84,15 +93,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "published_iso": "2026-12-18T16:00:00+00:00",
       "published_kst": "2026.12.19 01:00"
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet / Google",
-      "source": "Google 공식 블로그",
-      "title": "Here’s how we help cities time traffic lights to cut emissions.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
-      "published_iso": "2026-12-17T17:00:00+00:00",
-      "published_kst": "2026.12.18 02:00"
     },
     {
       "ticker": "NVDA",
