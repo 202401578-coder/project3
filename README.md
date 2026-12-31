@@ -11,7 +11,7 @@
 <!-- STOCK_REPORT_START -->
 
 ## 📊 [국내 반도체 브리핑] 삼성전자 & SK하이닉스
-> 기준 일시: **2026-12-30 23:50:40 KST**  *(GitHub Actions 자동 갱신)*
+> 기준 일시: **2027-01-01 00:00:27 KST**  *(GitHub Actions 자동 갱신)*
 
 ### 🇰🇷 국내 주식 (국장: 삼성전자 & SK하이닉스)
 > *💡 종목명 또는 [확인] 링크를 클릭하면 네이버 증권 공식 시세 페이지에서 실시간 가격을 바로 대조 검증할 수 있습니다.*
@@ -22,14 +22,14 @@
 
 ### 📰 핵심 뉴스 피드
 #### 🔹 삼성전자 (`005930`)
-- [삼성전자 주가 전망 2026: 증권가 목표주가 23만 ~ 60만 원, 시각차가 벌어진 이유](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEZBaDJhYU1lSV81ZHpzQVhwS3kzUFFSZV9WS1hqdzdQYWc0NU9aVDFsV1Rwb0h4aVBldG90UHRxX2lqNDJJR2YwYnhweHAzZ05NMkxYaHZMSk9WVnJWakhuWFZMdC1VbVhPdHZpb2UwVzlua00yTE13ZTVYeDc0allkWVNXaGZEdWxPeEhn?oc=5) `[Mitrade]`
-- [삼성전자, GaN 생산장비 DB하이텍에 매각 검토](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NNVp5NDljTTFHMGhsa1dUZm0yZkt5OXhRMjJXMWxhSTdjRlV2RFhnSHRHRHBtMGtfdEZIcm96ZTJZNFliN2NGX2NhNlotV3FRTFE1U0RocUNOQTJ6dGNtaEFsekFTdw?oc=5) `[디일렉]`
-- [삼성전자 반도체 협력사 해킹…개인정보 천6백여 건 유출](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IXzJoOWZoRzF5SlNsLVBVZW1HMDczSlJwNFdGanVreGpZNDFOM2VZbzNsTERmYl9Bd0dYZVdsWE5faTFBc3oxcVBjdkJuWDJIbGhEUlNtU0VOd3c?oc=5) `[KBS 뉴스]`
+- [삼성전자·하이닉스 中 공장 속탄다... 美 반입 허가 승인 안 나와](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlB4OGNUQVhIWTJrSHhNeDdBOTBFY3UzNXlFc2NLZXhZMUVrUnpZUUFVMWNXdHpuU1YyXzBvczhLVU5tVDZtTjl4aVZZU2xHb1R5bjlhcG1hREJheEcta0xmRmswUlVsSHhJbHF3U3BxWmFGMGd2Q29ORVZLNzZhS0pWSQ?oc=5) `[조선일보]`
+- [삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50eXJ6aXdIZ0NreHo2cmtvQ3VCZmNvNkdib1U3d2p1VVNCWDJQRFZNQWdrUVB5cld3dktKVXdnc2dyd2FnenNrcjFWYml1czdld0g2ZXNIZVlCUQ?oc=5) `[한국경제]`
+- [“107조 벌고도 주가가 왜 이래”…삼성전자, 2027년 최대 실적 전망에도 커지는 ‘정점론’](https://news.google.com/rss/articles/CBMibEFVX3lxTE5oazVCUDJBSDZwaFNRdHZmWm50ODdqNkxvZmFjOXg0WGdrZXgtNlRJWU9vS1JKVXFCZWhFa3JxbDhQSEZJU01scm50U1RzZ3JVckZWM3lRd2ZEdVVPdE5saTliMnRYWm50Q0VGUA?oc=5) `[데일리25]`
 
 #### 🔹 SK하이닉스 (`000660`)
-- [SK하이닉스, 반도체 증산 위해 9조원 규모 DUV 노광장비 도입](https://news.google.com/rss/articles/CBMigwFBVV95cUxQUDU4MTJrNW16TE1Kc0VQakJvUXBoUENOcGwteV9hNzNpYkhJMUFISGpjUGpYZzJPbkpoazd2U2FoN2xnSnRxX2tFVzNlTkpvdnZXdGpFcDRYTWJfaUwzWFdWckRVN3hjdVVjNjFsamV3dTJpRnlRbVVMejNyZmVYUjY0Yw?oc=5) `[조선일보]`
-- [SK하이닉스, ASML서 9.3조 규모 노광장비 확보](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CaUdsTl9Xdk8tazhFcGRzMkx3MHhSYlBITTh0VlFOcUVNWk9ONEFrcG84bFNHOS1lN0ZaTEhFczc3WGY1MWhfcTllVE02T1FBcDhidG1kbmhINGdf?oc=5) `[뉴스핌]`
-- [동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CYXF3X0phZ3o3QW0wdldyNHVRR244X1ZkblY0UW03Um4tVGI1NDZuMGx0QWFLWjQyclVzNFltMDlZSGFDWTU2SFBrYWpPUnpoeDZGS2txenFTd1XSAWBBVV95cUxQZmhiZk1oZEpfTVJCSEF2RTlTblM0M2o0SXhMYUs4M3QtU0lIYm5WUUIzVHNyUHFidFVuRDNucjN1RExyM29ZS2FmQkRuRjVlNUFqRWtVRndiVzB4MDJ5NTU?oc=5) `[연합뉴스]`
+- [용인 SK하이닉스 반도체클러스터 건설 현장서 40대 외주 업체 직원 부상](https://news.google.com/rss/articles/CBMieEFVX3lxTE50aWllQ3NDOFZBQ0VhMklfenNENUZKM2R5aDlaNDYyTXY0V0JNYVNwbWw2dGpvaU9oZXhBM3BsbldyTHdwZW82ZENQNjVCbXpoaXR0NWdiWGlfT3hwSE1VUEFCMFRGb202YkdoZmlzeE5kNmFqSVgzaNIBeEFVX3lxTE5HVUN6czFWbVIyZEJxbDY4a1VQRzFJdHJnUVhab0dMTVVtV0F3dUg1X3ZDTGdyOWs1Ri10dk9memd6Rkx0NTdKNmxhQm9MVEtpM2EyR1VKOE1vTjNOcllCdXF6dmM5U0lOMjVrVUxwTVM0dWNKamdvVA?oc=5) `[MBC 뉴스]`
+- [용인 SK하이닉스서 셔터박스 추락…40대 부상](https://news.google.com/rss/articles/CBMiakFVX3lxTE51Z3lSSlljaTNBNHZacndCb0c1aUpEa0Ixd1hESG1QbnJ4NXFrR2ZKc2taT25qamdtTlcyMi1KamFYNGRFOTJPZjNLSWpFV01wVmlhaHVVOVczUTZhYkxyVkJYMEhNQXlHYnc?oc=5) `[OBC 뉴스]`
+- [삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhZS1CWlpHUnEwTXg0aDJGa29TLWhqS0lKc05CbjIwZC1MLWNHUG9wb19GZXdpdGFuU3p2V281ZXNoT194N0dCcVBsQjdwVUNMdi13S0dvdDQybnfSAWBBVV95cUxOZmRZeUdSdDFoaVRSM1A3dlpGNUYtalVuMDhidHNUbHp0TW1SRkxHdHhkNE5oTmxqeFdvVGcyRUN5aGstOVFKUHpKVldkN0c1MkdIZjNGeEZZalVrSDRWcnM?oc=5) `[연합뉴스]`
 
 
 <!-- STOCK_REPORT_END -->
